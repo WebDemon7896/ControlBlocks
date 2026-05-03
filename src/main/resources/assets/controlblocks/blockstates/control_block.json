@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "controlblocks:block/control_block"
+    }
+  }
+}
