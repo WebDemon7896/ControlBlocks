@@ -1,6 +1,6 @@
 ###### CONTROL BLOCKS - MINECRAFT MOD (README.MD)<br/>
 ###### By: Web Demon (web.demon/Web_7896) -- Minecraft Java (Forge) on 1.20.1 -- Supports 1.20, 1.20.1, 1.20.2, 1.20.3,1.20.4, 1.20.5, 1.20.6
-###### Last Reviewed: 2026/05/03 at 6:28 PM
+###### Last Reviewed: 2026/05/08 at 2:28 PM
 
 # Control Blocks - Read Me
 Control Blocks is in the project I've put the most energy in, and one of those I care the most. It's my first Minecraft mod, which I had the idea of in a totally random moment!
@@ -48,7 +48,7 @@ If you're interested, this mod has some ways to make it easy for you. Read more 
 * **Developed with:** IntelliJ IDEA Free Version
 * **Disponible on:** Curseforge & Modrinth
 * **Developed by:** Web Demon
-* **Version**: 1.1.0
+* **Version**: 1.1.1
 
 ****
 ## Useful Links

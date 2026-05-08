@@ -1,6 +1,11 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "controlblocks:block/control_block"
+    "down": "controlblocks:block/controlblocktop",
+    "up": "controlblocks:block/controlblocktop",
+    "north": "controlblocks:block/controlblockfront",
+    "east": "controlblocks:block/controlblockside",
+    "south": "controlblocks:block/controlblockback",
+    "west": "controlblocks:block/controlblockside"
   }
 }

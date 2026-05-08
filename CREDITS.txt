@@ -1,1 +1,3 @@
-Mod made by Web Demon
+Mod made by Web Demon (https://www.webdemon.xyz)
+Textures made with Blockbench
+Made with IntelliJ IDEA
